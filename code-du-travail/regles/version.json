@@ -1,15 +1,15 @@
 {
-  "version": "du 29/11/2026",
+  "version": "du 30/11/2026",
   "programmeMin": 1,
   "sources": {
     "ministere": "4.254.0",
     "urssaf": "11.1.0",
-    "fiches": "4.1375.0",
+    "fiches": "4.1376.0",
     "conventions": "20261127-32d26eac"
   },
   "fichiers": {
     "calculateurs": "calculateurs-4.254.0.json",
     "urssaf": "urssaf-11.1.0.json",
-    "fiches": "fiches-4.1375.0.json"
+    "fiches": "fiches-4.1376.0.json"
   }
 }
