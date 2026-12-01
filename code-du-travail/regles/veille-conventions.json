@@ -1,6 +1,24 @@
 {
  "changements": [
   {
+   "idcc": "1182",
+   "type": "nouvel-accord",
+   "avant": "Avenant du 6 avril 2021 relatif à la valeur du point au 1er avril 2021",
+   "apres": "Accord du 15 septembre 2026 relatif à la valeur du point au 1er septembre 2026",
+   "effet": "2026-09-01",
+   "statut": "formule",
+   "le": "2026-12-01"
+  },
+  {
+   "idcc": "2272",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 45 du 20 février 2026 relatif à la réévaluation des salaires minima conventionnels au 1er avril 2026",
+   "apres": "Avenant n° 46 du 15 septembre 2026 relatif à la réévaluation des salaires minima conventionnels au 1er octobre 2026",
+   "effet": "2026-10-01",
+   "statut": "automatique",
+   "le": "2026-12-01"
+  },
+  {
    "idcc": "86",
    "type": "nouvel-accord",
    "avant": "Avenant du 19 mars 2025 relatif aux salaires minima conventionnels (annexe III de la convention)",
@@ -442,5 +460,5 @@
    "le": "2026-10-31"
   }
  ],
- "verifie": "2026-11-28"
+ "verifie": "2026-12-01"
 }
