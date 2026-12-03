@@ -1,5 +1,5 @@
 {
-  "verifie": "2026-10-24",
+  "verifie": "2026-12-03",
   "conges": {
     "joursParMois": 2.5,
     "joursMax": 30,
@@ -265,5 +265,23 @@
     "repasPlafond": 21.1,
     "teletravailJour": 2.7,
     "teletravailAn": 626.4
+  },
+  "smic": {
+    "horaire": 12.51,
+    "depuis": "2026-12-01",
+    "minimumGaranti": 4.39,
+    "minimumGarantiPrecedent": 4.35
+  },
+  "assistantMaternel": {
+    "partSmic": 0.281,
+    "tauxConventionnel": 4.2,
+    "tauxTitre": 4.37,
+    "entretienPartMG": 0.9,
+    "entretienHeures": 9,
+    "entretienPlancher": 2.65,
+    "heuresMajorees": 45,
+    "majorationMin": 10,
+    "dureeMaxSemaine": 48,
+    "heuresMaxAn": 2250
   }
 }
