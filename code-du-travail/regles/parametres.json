@@ -1,5 +1,5 @@
 {
-  "verifie": "2026-12-03",
+  "verifie": "2026-12-08",
   "conges": {
     "joursParMois": 2.5,
     "joursMax": 30,
@@ -16,7 +16,10 @@
     "joursBase": 30,
     "joursParTranche": 10,
     "ansParTranche": 5,
-    "joursMax": 90
+    "joursMax": 90,
+    "tauxIJ": 0.5,
+    "diviseurIJ": 91.25,
+    "plafondIJSmic": 1.4
   },
   "heuresSup": {
     "dureeLegale": 35,
