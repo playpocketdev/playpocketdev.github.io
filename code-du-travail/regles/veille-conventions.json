@@ -1,6 +1,43 @@
 {
  "changements": [
   {
+   "idcc": "1077",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 74 du 26 mars 2025 relatif aux salaires",
+   "apres": "Avenant n° 75 du 29 septembre 2026 relatif aux salaires au 1er octobre 2026",
+   "effet": "2025-07-03",
+   "statut": "automatique",
+   "le": "2026-12-15"
+  },
+  {
+   "idcc": "1405",
+   "secteur": "Légumes frais prêts à l’emploi",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 14 du 4 mars 2026 relatif à la grille des salaires de l'annexe particulière « Légumes frais prêt à l'emploi »",
+   "apres": "Avenant n° 15 du 8 septembre 2026 relatif à la grille des salaires de l'annexe particulière « Légumes frais prêts à l'emploi »",
+   "effet": "2026-10-01",
+   "statut": "automatique",
+   "le": "2026-12-15"
+  },
+  {
+   "idcc": "1405",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 33 du 4 mars 2026 relatif à la grille des salaires au 1er avril 2026",
+   "apres": "Avenant n° 34 du 8 septembre 2026 relatif à la grille des salaires au 1er octobre 2026",
+   "effet": "2026-10-01",
+   "statut": "automatique",
+   "le": "2026-12-15"
+  },
+  {
+   "idcc": "1518",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 208 du 23 juin 2025 relatif à la négociation salariale annuelle obligatoire",
+   "apres": "Avenant n° 213 du 24 septembre 2026 relatif à la négociation salariale annuelle obligatoire",
+   "effet": "2026-09-24",
+   "statut": "a-verifier",
+   "le": "2026-12-15"
+  },
+  {
    "idcc": "1480",
    "type": "nouvel-accord",
    "avant": "Avenant n° 5 du 6 juillet 2026 à l'accord du 3 juillet 2019 relatif à la classification et aux salaires minima des journalistes d'agences de presse",
@@ -523,6 +560,6 @@
    "le": "2026-10-31"
   }
  ],
- "verifie": "2026-12-14",
+ "verifie": "2026-12-15",
  "sansSecteur": []
 }
