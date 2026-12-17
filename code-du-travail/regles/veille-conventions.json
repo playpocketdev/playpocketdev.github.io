@@ -1,6 +1,15 @@
 {
  "changements": [
   {
+   "idcc": "200",
+   "type": "nouvel-accord",
+   "avant": "Avenant n° 103 du 30 mars 2026 relatif aux salaires à compter du 1er mars 2026",
+   "apres": "Avenant n° 104 du 17 septembre 2026 relatif aux salaires à compter du 1er septembre 2026",
+   "effet": "2026-09-17",
+   "statut": "automatique",
+   "le": "2026-12-17"
+  },
+  {
    "idcc": "1077",
    "type": "nouvel-accord",
    "avant": "Avenant n° 74 du 26 mars 2025 relatif aux salaires",
@@ -560,6 +569,6 @@
    "le": "2026-10-31"
   }
  ],
- "verifie": "2026-12-15",
+ "verifie": "2026-12-17",
  "sansSecteur": []
 }
