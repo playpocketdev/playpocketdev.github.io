@@ -1,6 +1,24 @@
 {
  "changements": [
   {
+   "idcc": "1483",
+   "type": "nouvel-accord",
+   "avant": "Accord du 12 juin 2026 relatif aux salaires minima et primes d'ancienneté applicables à Mayotte dans le cadre de la convergence sociale",
+   "apres": "Avenant n° 30 du 18 septembre 2026 relatif aux salaires minima et à la prime d'ancienneté",
+   "effet": "2027-01-01",
+   "statut": "automatique",
+   "le": "2026-12-22"
+  },
+  {
+   "idcc": "2219",
+   "type": "nouvel-accord",
+   "avant": "Accord du 28 avril 2026 relatif aux rémunérations minimales",
+   "apres": "Accord du 15 septembre 2026 relatif aux rémunérations minimales",
+   "effet": "2027-01-01",
+   "statut": "automatique",
+   "le": "2026-12-22"
+  },
+  {
    "idcc": "200",
    "type": "nouvel-accord",
    "avant": "Avenant n° 103 du 30 mars 2026 relatif aux salaires à compter du 1er mars 2026",
@@ -569,6 +587,6 @@
    "le": "2026-10-31"
   }
  ],
- "verifie": "2026-12-19",
+ "verifie": "2026-12-22",
  "sansSecteur": []
 }
