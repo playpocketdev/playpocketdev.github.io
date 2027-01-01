@@ -1,6 +1,15 @@
 {
  "changements": [
   {
+   "idcc": "2609",
+   "type": "nouvel-accord",
+   "avant": "Accords de salaires régionaux",
+   "apres": "Accords de salaires régionaux",
+   "effet": "2027-01-01",
+   "statut": "regional",
+   "le": "2027-01-01"
+  },
+  {
    "idcc": "1483",
    "type": "nouvel-accord",
    "avant": "Accord du 12 juin 2026 relatif aux salaires minima et primes d'ancienneté applicables à Mayotte dans le cadre de la convergence sociale",
@@ -587,6 +596,6 @@
    "le": "2026-10-31"
   }
  ],
- "verifie": "2026-12-31",
+ "verifie": "2027-01-01",
  "sansSecteur": []
 }
